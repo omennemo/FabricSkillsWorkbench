@@ -1,0 +1,14 @@
+---
+description: Microsoft Fabric development context from skills-for-fabric
+alwaysApply: true
+---
+
+# Microsoft Fabric Development
+
+Use skills-for-fabric skills from `~/.cursor/skills/` for Fabric workloads.
+
+- Cross-workload orchestration: start with `agents/FabricDataEngineer.agent.md` in the skills-for-fabric repo (`~/.cursor/skills-for-fabric/agents/`).
+- Authentication: `az login` then `az account get-access-token --resource https://api.fabric.microsoft.com`
+- API reference: https://learn.microsoft.com/en-us/rest/api/fabric/articles/
+- For Power BI natural-language questions, use the `fabriciq` skill (requires FabricIQ MCP).
+- Repo location: ~/.cursor/skills-for-fabric

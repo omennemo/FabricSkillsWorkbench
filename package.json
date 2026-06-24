@@ -1,0 +1,14 @@
+{
+  "name": "fabric-skills-workbench",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "dev:npm": "npm run dev -w @fabric-workbench/api & npm run dev -w @fabric-workbench/web",
+    "build": "pnpm run -r build",
+    "build:npm": "npm run build -w @fabric-workbench/medallion-template && npm run build -w @fabric-workbench/api && npm run build -w @fabric-workbench/web",
+    "typecheck": "pnpm run -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
